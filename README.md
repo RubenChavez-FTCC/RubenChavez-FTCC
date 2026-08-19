@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello,
+ 
+ I'm Ruben Chavez, I'm an engineering major hoping to transfer to get a bachelors of electrical engineering.
 
-<!--
-**RubenChavez-FTCC/RubenChavez-FTCC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+ - I got two dogs at home
+ - My favorite game is Elden Ring
+ - I like movies, I next want to watch Lady Vengeance as of now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Class I'm taking
+
+ - Calc 1
+ - Intro to Chem
+ - C++
+ - Eng 111
+
+
